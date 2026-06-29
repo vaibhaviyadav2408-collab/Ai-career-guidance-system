@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Career Guidance System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#e3f2fd,#f5f5f5);
+    color:#333;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero h2{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.features{
+    padding:50px 20px;
+}
+
+.features h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0d47a1;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+
+.why-us{
+    background:white;
+    margin:40px auto;
+    max-width:1000px;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.why-us h2{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+.cta{
+    text-align:center;
+    padding:40px 20px;
+}
+
+button{
+    background:#0d47a1;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+#message{
+    margin-top:20px;
+    font-size:20px;
+    color:green;
+    font-weight:bold;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    line-height:1.8;
+}
+
+.navbar{
+background:#1565c0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+.logo{
+color:white;
+font-size:24px;
+font-weight:bold;
+}
+.nav-links{
+list-style:none;
+display:flex;
+gap:20px;
+}
+.nav-links a{
+color:white;
+text-decoration:none;
+}
+.nav-links a:hover{
+color:#ffeb3b;
+}
+@media(max-width:768px){
+.navbar{
+flex-direction:column;
+gap:10px;
+}
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">Career Assessment</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Assessment</a></li>
+<li><a href="3.html">Guidance</a></li>
+<li><a href="4.html">Skill</a></li>
+<li><a href="5.html">Trends</a></li>
+</ul>
+</nav>
+
+
+<header>
+    <h1>AI Career Guidance System</h1>
+    <p>Find Your Perfect Career Path with Artificial Intelligence</p>
+</header>
+
+<section class="hero">
+    <h2>Welcome to AI Career Guidance System</h2>
+    <p>
+        Discover your ideal career path with the power of Artificial Intelligence.
+        Our AI Career Guidance System helps students and job seekers identify
+        suitable careers based on their interests, skills, personality, and goals.
+    </p>
+</section>
+
+<section class="features">
+    <h2>Features</h2>
+
+    <div class="feature-grid">
+        <div class="card">
+            <h3>AI-Powered Recommendations</h3>
+            <p>Get personalized career suggestions using advanced AI analysis.</p>
+        </div>
+
+        <div class="card">
+            <h3>Skill Assessment Tests</h3>
+            <p>Evaluate your strengths and identify areas for improvement.</p>
+        </div>
+
+        <div class="card">
+            <h3>Learning Paths</h3>
+            <p>Receive customized learning roadmaps for your chosen career.</p>
+        </div>
+
+        <div class="card">
+            <h3>Career Trend Analysis</h3>
+            <p>Stay updated with future-ready and in-demand career options.</p>
+        </div>
+
+        <div class="card">
+            <h3>Job Market Insights</h3>
+            <p>Explore industry trends and employment opportunities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Progress Dashboard</h3>
+            <p>Track your learning journey and career development progress.</p>
+        </div>
+    </div>
+</section>
+
+<section class="why-us">
+    <h2>Why Choose Us?</h2>
+    <p>
+        Our intelligent system analyzes your strengths and provides
+        data-driven career suggestions to help you make informed decisions
+        about your future.
+    </p>
+</section>
+
+<section class="cta">
+    <h2>Start Your Career Journey Today!</h2>
+    <button onclick="showMessage()">Get Started</button>
+    <div id="message"></div>
+</section>
+
+<footer>
+    <p><strong>Guide Teacher:</strong> Ms. Vaibhavi Yadav</p>
+    <p><strong>College Name:</strong> KBP Polytechnic, Satara</p>
+    <p><strong>Course:</strong> AI for Software Development</p>
+    <p><strong>Date:</strong> 29/06/2026</p>
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("message").innerHTML =
+    "🎯 Welcome! Your AI-powered career journey begins now.";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning Resources & Skill Development</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef5ff,#dbeafe);
+    color:#333;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.intro{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.intro p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+.resource-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    margin-bottom:40px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#1565c0;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin:10px 0;
+}
+
+.roadmap{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.roadmap h2{
+    color:#1565c0;
+    margin-bottom:20px;
+}
+
+.roadmap ol{
+    padding-left:25px;
+}
+
+.roadmap li{
+    margin:12px 0;
+    font-size:18px;
+}
+
+.button-section{
+    text-align:center;
+    margin-top:40px;
+}
+
+button{
+    background:#1565c0;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0d47a1;
+}
+
+#message{
+    margin-top:20px;
+    font-size:20px;
+    color:green;
+    font-weight:bold;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+    line-height:1.8;
+}
+
+html{scroll-behavior:smooth;}
+.navbar{
+background:#1565c0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+.logo{color:white;font-size:24px;font-weight:bold;}
+.nav-links{list-style:none;display:flex;gap:20px;}
+.nav-links a{color:white;text-decoration:none;}
+.nav-links a:hover{color:#ffeb3b;}
+@media(max-width:768px){
+.navbar{flex-direction:column;gap:10px;}
+.nav-links{flex-wrap:wrap;justify-content:center;}
+}
+
+</style>
+</head>
+<body>
+
+
+<nav class="navbar">
+<div class="logo">Career Assessment</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Assessment</a></li>
+<li><a href="3.html">Guidance</a></li>
+<li><a href="4.html">Skill</a></li>
+<li><a href="5.html">Trends</a></li>
+</ul>
+</nav>
+
+
+<header id="home">
+    <h1>Learning & Skill Development</h1>
+    <p>Enhance Your Skills with AI-Recommended Learning Resources</p>
+</header>
+
+<div class="container">
+
+    <div class="intro">
+        <p>
+            Enhance your skills with curated resources recommended by AI.
+            Follow structured learning paths to build knowledge, gain experience,
+            and achieve your career goals.
+        </p>
+    </div>
+
+    <div class="resource-grid" id="resources">
+
+        <div class="card">
+            <h2>Beginner Level</h2>
+            <ul>
+                <li>Introduction to Programming</li>
+                <li>Digital Literacy</li>
+                <li>Basic Communication Skills</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Intermediate Level</h2>
+            <ul>
+                <li>Data Analysis Fundamentals</li>
+                <li>Web Development</li>
+                <li>Database Management</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Advanced Level</h2>
+            <ul>
+                <li>Artificial Intelligence</li>
+                <li>Cloud Computing</li>
+                <li>Cybersecurity</li>
+                <li>Data Science</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="roadmap" id="roadmap">
+        <h2>Learning Roadmap</h2>
+        <ol>
+            <li>Learn Fundamentals</li>
+            <li>Complete Projects</li>
+            <li>Build Portfolio</li>
+            <li>Earn Certifications</li>
+            <li>Apply for Internships</li>
+            <li>Secure a Job</li>
+        </ol>
+    </div>
+
+    <div class="button-section">
+        <button onclick="showMessage()">Start Learning</button>
+        <p id="message"></p>
+    </div>
+
+</div>
+
+<footer id="contact">
+    <p><strong>Guide Teacher:</strong> Ms. Vaibhavi Yadav</p>
+    <p><strong>College Name:</strong> KBP Polytechnic, Satara</p>
+    <p><strong>Course Name:</strong> AI for Software Development</p>
+    <p><strong>Date:</strong> 29/06/2026</p>
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("message").innerHTML =
+    "🎓 Great! Follow the roadmap step-by-step to build a successful career.";
+}
+</script>
+
+</body>
+</html>

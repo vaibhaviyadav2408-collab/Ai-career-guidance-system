@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Trends & Dashboard</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+html{scroll-behavior:smooth;}
+body{background:linear-gradient(135deg,#f0f7ff,#e3f2fd);color:#333;}
+
+.navbar{
+    background:#1565c0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.logo{color:white;font-size:24px;font-weight:bold;}
+.nav-links{list-style:none;display:flex;gap:20px;}
+.nav-links a{color:white;text-decoration:none;}
+.nav-links a:hover{color:#ffeb3b;}
+
+header{background:#0d47a1;color:white;text-align:center;padding:40px 20px;}
+header h1{font-size:40px;margin-bottom:10px;}
+
+.container{width:90%;max-width:1200px;margin:40px auto;}
+.section-title{text-align:center;color:#0d47a1;margin-bottom:20px;}
+.intro{text-align:center;font-size:18px;margin-bottom:40px;}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;}
+.card,.prediction,.progress-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+.card:hover{transform:translateY(-8px);}
+.card h3,.prediction h2,.progress-card h2{color:#1565c0;}
+
+.progress-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.progress-card{text-align:center;}
+
+.button-area{text-align:center;margin-top:40px;}
+button{
+    background:#1565c0;color:white;border:none;
+    padding:15px 30px;border-radius:30px;cursor:pointer;
+}
+button:hover{background:#0d47a1;}
+#message{margin-top:20px;font-size:20px;color:green;font-weight:bold;}
+
+footer{
+    background:#0d47a1;color:white;text-align:center;
+    padding:20px;margin-top:50px;line-height:1.8;
+}
+
+@media(max-width:768px){
+    .navbar{flex-direction:column;gap:10px;}
+    .nav-links{flex-wrap:wrap;justify-content:center;}
+}
+</style>
+</head>
+<body>
+
+
+<nav class="navbar">
+<div class="logo">Career Assessment</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Assessment</a></li>
+<li><a href="3.html">Guidance</a></li>
+<li><a href="4.html">Skill</a></li>
+<li><a href="5.html">Trends</a></li>
+</ul>
+</nav>
+
+<header id="home">
+    <h1>Career Trends Dashboard</h1>
+    <p>Explore Future Careers and Track Your Progress</p>
+</header>
+
+<div class="container">
+    <h2 class="section-title" id="careers">Stay Updated with the Latest Job Market Trends</h2>
+
+    <p class="intro">
+        Discover emerging careers, monitor your learning journey,
+        and explore AI-powered career predictions.
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Trending Careers</h3>
+            <ul>
+                <li>AI Engineer</li>
+                <li>Machine Learning Specialist</li>
+                <li>Data Scientist</li>
+                <li>Cloud Architect</li>
+                <li>Cybersecurity Analyst</li>
+                <li>Robotics Engineer</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Dashboard Features</h3>
+            <ul>
+                <li>Career Progress Tracker</li>
+                <li>Skill Completion Status</li>
+                <li>Assessment History</li>
+                <li>Learning Goals</li>
+                <li>Achievement Badges</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="prediction" id="predictions">
+        <h2>Future Career Predictions</h2>
+        <p>AI predicts the fastest-growing careers over the next decade.</p>
+    </div>
+
+    <div class="progress-section" id="progress">
+        <h2 class="section-title">Your Progress</h2>
+        <div class="progress-grid">
+            <div class="progress-card"><h2>5</h2><p>Assessments Completed</p></div>
+            <div class="progress-card"><h2>12</h2><p>Skills Learned</p></div>
+            <div class="progress-card"><h2>8</h2><p>Career Matches Found</p></div>
+            <div class="progress-card"><h2>3</h2><p>Certifications Earned</p></div>
+        </div>
+    </div>
+
+    <div class="button-area">
+        <button onclick="showMessage()">View Future Opportunities</button>
+        <p id="message"></p>
+    </div>
+</div>
+
+<footer id="contact">
+    <p><strong>Guide Teacher:</strong> Ms. Vaibhavi Yadav</p>
+    <p><strong>College Name:</strong> KBP Polytechnic, Satara</p>
+    <p><strong>Course Name:</strong> AI for Software Development</p>
+    <p><strong>Date:</strong> 29/06/2026</p>
+</footer>
+
+<script>
+function showMessage(){
+document.getElementById("message").innerHTML =
+"🚀 Keep learning! The future belongs to skilled professionals in AI, Data Science, Cybersecurity, and Cloud Computing.";
+}
+</script>
+</body>
+</html>

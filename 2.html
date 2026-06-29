@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Assessment - AI Career Guidance System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#e8f5e9,#f1f8ff);
+    color:#333;
+}
+
+header{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+header h1{
+    font-size:38px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+}
+
+.intro{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.intro h2{
+    color:#1565c0;
+    margin-bottom:15px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-bottom:40px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#1565c0;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin:8px 0;
+}
+
+.how-it-works{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom:40px;
+}
+
+.how-it-works h2{
+    color:#1565c0;
+    margin-bottom:20px;
+}
+
+.how-it-works ol{
+    padding-left:25px;
+}
+
+.how-it-works li{
+    margin:12px 0;
+    font-size:17px;
+}
+
+.assessment-btn{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+button{
+    background:#1565c0;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0d47a1;
+}
+
+#result{
+    margin-top:20px;
+    font-size:20px;
+    color:green;
+    font-weight:bold;
+}
+
+footer{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:20px;
+    line-height:1.8;
+}
+
+html{scroll-behavior:smooth;}
+.navbar{
+background:#1565c0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+.logo{
+color:white;
+font-size:24px;
+font-weight:bold;
+}
+.nav-links{
+list-style:none;
+display:flex;
+gap:20px;
+}
+.nav-links a{
+color:white;
+text-decoration:none;
+}
+.nav-links a:hover{
+color:#ffeb3b;
+}
+@media(max-width:768px){
+.navbar{
+flex-direction:column;
+gap:10px;
+}
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+
+</style>
+</head>
+<body>
+
+
+<nav class="navbar">
+<div class="logo">Career Assessment</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Assessment</a></li>
+<li><a href="3.html">Guidance</a></li>
+<li><a href="4.html">Skill</a></li>
+<li><a href="5.html">Trends</a></li>
+</ul>
+</nav>
+
+
+<header id="home">
+    <h1>Career Assessment</h1>
+    <p>Discover Careers That Match Your Skills and Interests</p>
+</header>
+
+<div class="container">
+
+    <section class="intro" id="assessment">
+        <h2>Take Our Smart Assessment</h2>
+        <p>
+            Take our smart assessment to discover careers that match
+            your abilities, interests, and personality traits.
+        </p>
+    </section>
+
+    <div class="cards" id="features">
+
+        <div class="card">
+            <h3>Interests</h3>
+            <ul>
+                <li>Technology</li>
+                <li>Business</li>
+                <li>Healthcare</li>
+                <li>Arts & Design</li>
+                <li>Education</li>
+                <li>Engineering</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Skills</h3>
+            <ul>
+                <li>Problem Solving</li>
+                <li>Communication</li>
+                <li>Creativity</li>
+                <li>Leadership</li>
+                <li>Analytical Thinking</li>
+                <li>Teamwork</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Personality Traits</h3>
+            <ul>
+                <li>Introvert / Extrovert</li>
+                <li>Independent / Collaborative</li>
+                <li>Risk Taker / Planner</li>
+                <li>Innovative / Practical</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+        <ol>
+            <li>Complete the questionnaire.</li>
+            <li>AI analyzes your responses.</li>
+            <li>Receive personalized career recommendations.</li>
+            <li>Explore suggested learning resources and career paths.</li>
+        </ol>
+    </section>
+
+    <div class="assessment-btn">
+        <button onclick="startAssessment()">
+            Start Assessment
+        </button>
+        <div id="result"></div>
+    </div>
+
+</div>
+
+<footer id="contact">
+    <p><strong>Guide Teacher:</strong> Ms. Vaibhavi Yadav</p>
+    <p><strong>College Name:</strong> KBP Polytechnic, Satara</p>
+    <p><strong>Course:</strong> AI for Software Development</p>
+    <p><strong>Date:</strong> 29/06/2026</p>
+</footer>
+
+<script>
+function startAssessment(){
+    document.getElementById("result").innerHTML =
+    "✅ Assessment Started! Answer the questions to receive AI-powered career recommendations.";
+}
+</script>
+
+</body>
+</html>

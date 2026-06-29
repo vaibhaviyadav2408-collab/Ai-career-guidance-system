@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Career Guidance System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* Navigation */
+nav{
+    background:#0d47a1;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:#ffeb3b;
+}
+
+.menu-btn{
+    display:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+header{
+    background:linear-gradient(135deg,#0d47a1,#1565c0);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+section{
+    padding:60px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+
+.assessment-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.assessment-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+button{
+    background:#0d47a1;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+#result{
+    margin-top:20px;
+    font-size:20px;
+    color:green;
+    font-weight:bold;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:25px;
+    line-height:2;
+}
+
+@media(max-width:768px){
+
+.nav-links{
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:#0d47a1;
+    text-align:center;
+}
+
+.nav-links.active{
+    display:flex;
+}
+
+.nav-links li{
+    margin:15px 0;
+}
+
+.menu-btn{
+    display:block;
+}
+
+header h1{
+    font-size:32px;
+}
+
+}
+</style>
+</head>
+<body>
+
+
+<nav class="navbar">
+<div class="logo">Career Assessment</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Assessment</a></li>
+<li><a href="3.html">Guidance</a></li>
+<li><a href="4.html">Skill</a></li>
+<li><a href="5.html">Trends</a></li>
+</ul>
+</nav>
+
+<header id="home">
+    <h1>AI Career Guidance System</h1>
+    <p>Find Your Perfect Career Path with Artificial Intelligence</p>
+</header>
+
+<section>
+<div class="container">
+    <h2 class="section-title">Welcome</h2>
+
+    <p style="text-align:center;font-size:18px;line-height:1.8;">
+        Discover your ideal career path with the power of Artificial
+        Intelligence. Our AI Career Guidance System helps students
+        identify careers based on interests, skills, personality,
+        and future goals.
+    </p>
+</div>
+</section>
+
+<section id="features">
+<div class="container">
+
+<h2 class="section-title">Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>AI-Powered Recommendations</h3>
+<p>Get personalized career suggestions using AI analysis.</p>
+</div>
+
+<div class="card">
+<h3>Skill Assessment Tests</h3>
+<p>Evaluate strengths and identify improvement areas.</p>
+</div>
+
+<div class="card">
+<h3>Learning Paths</h3>
+<p>Customized learning roadmaps for chosen careers.</p>
+</div>
+
+<div class="card">
+<h3>Career Trend Analysis</h3>
+<p>Stay updated with future-ready opportunities.</p>
+</div>
+
+<div class="card">
+<h3>Job Market Insights</h3>
+<p>Explore industry trends and employment opportunities.</p>
+</div>
+
+<div class="card">
+<h3>Progress Dashboard</h3>
+<p>Track learning journey and career growth.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="assessment">
+<div class="container">
+
+<h2 class="section-title">Career Assessment</h2>
+
+<div class="assessment-box">
+
+<p style="text-align:center;font-size:18px;">
+Take our smart assessment to discover careers matching your abilities and interests.
+</p>
+
+<div class="assessment-grid">
+
+<div class="card">
+<h3>Interests</h3>
+<ul>
+<li>Technology</li>
+<li>Business</li>
+<li>Healthcare</li>
+<li>Arts & Design</li>
+<li>Education</li>
+<li>Engineering</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Skills</h3>
+<ul>
+<li>Problem Solving</li>
+<li>Communication</li>
+<li>Creativity</li>
+<li>Leadership</li>
+<li>Analytical Thinking</li>
+<li>Teamwork</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Personality Traits</h3>
+<ul>
+<li>Introvert / Extrovert</li>
+<li>Independent / Collaborative</li>
+<li>Risk Taker / Planner</li>
+<li>Innovative / Practical</li>
+</ul>
+</div>
+
+</div>
+
+<center>
+<button onclick="startAssessment()">Start Assessment</button>
+<div id="result"></div>
+</center>
+
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<h2 class="section-title">Why Choose Us?</h2>
+
+<p style="text-align:center;font-size:18px;line-height:1.8;">
+Our intelligent system analyzes strengths and provides
+data-driven career suggestions to help make informed
+decisions about the future.
+</p>
+
+</div>
+</section>
+
+<footer id="contact">
+    <p><strong>Guide Teacher:</strong> Ms. Vaibhavi Yadav</p>
+    <p><strong>College Name:</strong> KBP Polytechnic, Satara</p>
+    <p><strong>Course:</strong> AI for Software Development</p>
+    <p><strong>Date:</strong> 29/06/2026</p>
+</footer>
+
+<script>
+
+function toggleMenu(){
+    document.querySelector(".nav-links").classList.toggle("active");
+}
+
+function startAssessment(){
+
+let careers=[
+"AI Developer",
+"Data Scientist",
+"Software Engineer",
+"Cyber Security Analyst",
+"Machine Learning Engineer",
+"Business Analyst"
+];
+
+let randomCareer=
+careers[Math.floor(Math.random()*careers.length)];
+
+document.getElementById("result").innerHTML=
+"✅ Recommended Career: <b>" + randomCareer + "</b>";
+}
+
+</script>
+
+</body>
+</html>
